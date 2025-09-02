@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Empresa
+comment1.params=funcionarios
+comment1.target=Empresa(Funcionario[])
+comment2.params=
+comment2.target=Funcionario\ maiorSalario()
+comment3.params=
+comment3.target=double\ gastoTotalSalarial()
+comment4.params=
+comment4.target=double\ gastoTotalQuinquenios()
+numComments=5
